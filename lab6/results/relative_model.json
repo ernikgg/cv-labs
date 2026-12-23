@@ -1,0 +1,8 @@
+{
+  "model": "depth-anything/Depth-Anything-V2-Small-hf",
+  "weights_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "device": "cpu",
+  "depth_estimation_type": "relative",
+  "max_depth": null,
+  "torch_version": "2.16.0+cpu"
+}

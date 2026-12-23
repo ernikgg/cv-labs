@@ -1,0 +1,8 @@
+{
+  "model": "depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf",
+  "weights_sha256": "e990eb82fbf11b05b7813261196a2b841bdcf5a05f64396724a8987fa90504a3",
+  "device": "cpu",
+  "depth_estimation_type": "metric",
+  "max_depth": 20,
+  "torch_version": "2.16.0+cpu"
+}

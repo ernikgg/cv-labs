@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+lab2/data/catball.mp4
+lab2/results/camera/
+lab3/results/camera/
+tmp/
+lab2/results/video/*.mp4
+lab2/results/video/*.png
+lab4/data/
+lab4/results/corners/
+lab5/data/
+lab5/results/annotated/
+lab6/data/
+lab6/results/markers.png
+lab6/checkpoints/

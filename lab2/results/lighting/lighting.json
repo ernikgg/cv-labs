@@ -1,0 +1,23 @@
+[
+  {
+    "condition": "normal",
+    "factor": 1.0,
+    "center": [
+      99,
+      385
+    ]
+  },
+  {
+    "condition": "dim",
+    "factor": 0.5,
+    "center": [
+      101,
+      384
+    ]
+  },
+  {
+    "condition": "dark",
+    "factor": 0.18,
+    "center": null
+  }
+]

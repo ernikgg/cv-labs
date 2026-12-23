@@ -1,0 +1,35 @@
+{
+  "source": "image_benchmark",
+  "frames": 60,
+  "duration_seconds": 3.5899405479431152,
+  "average_fps": 16.71336870310498,
+  "detections": [
+    {
+      "image": "selfie.jpg",
+      "faces": [
+        {
+          "eyes": 2,
+          "smiling": true
+        }
+      ]
+    },
+    {
+      "image": "mike-neutral.jpg",
+      "faces": [
+        {
+          "eyes": 2,
+          "smiling": false
+        }
+      ]
+    },
+    {
+      "image": "mike-closed.jpg",
+      "faces": [
+        {
+          "eyes": 0,
+          "smiling": true
+        }
+      ]
+    }
+  ]
+}
